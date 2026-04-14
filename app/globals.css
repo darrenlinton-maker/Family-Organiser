@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(180deg, #FFF5F0 0%, #F0ECFF 50%, #EEFFF8 100%);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, button {
+  font-family: 'Nunito', sans-serif;
+}
+
+input:focus, select:focus {
+  border-color: #845EC2 !important;
+  box-shadow: 0 0 0 3px rgba(132, 94, 194, 0.13) !important;
+  outline: none;
+}
+
+button:active {
+  transform: scale(0.96) !important;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#845EC2, #FF6B9D);
+  border-radius: 5px;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.2; }
+}
+
+@keyframes popIn {
+  0% { transform: translateX(100%) scale(0.8); opacity: 0; }
+  100% { transform: translateX(0) scale(1); opacity: 1; }
+}
